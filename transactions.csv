@@ -1,0 +1,5 @@
+Account Number,Transaction,Amount
+1001,Deposit,5000
+1002,Deposit,8000
+1001,Deposit,10000.0
+1001,Withdraw,10000.0
